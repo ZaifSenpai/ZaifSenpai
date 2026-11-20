@@ -90,7 +90,7 @@ Total coding time logged: [![wakatime](https://wakatime.com/badge/user/b52e42fd-
 
 [<img alt="Huzaifa Butt | LinkedIn" height="22px" src="https://i.imgur.com/OQUXwNp.jpeg"/>][linkedin]
 &nbsp;&nbsp;
-[<img alt="Send email to escbutt@gmail.com" height="22px" src="https://i.imgur.com/20rBedd.jpeg"/>][gmail]
+[<img alt="Send email to zaif.dev@gmail.com" height="22px" src="https://i.imgur.com/20rBedd.jpeg"/>][gmail]
 <br />
 <br />
 [![Hire Me On Upwork](https://img.shields.io/badge/Upwork-Hire_Me-%236FDA44.svg?style=flat&logo=upwork&logoColor=6FDA44&labelColor=black)][upwork]&nbsp;&nbsp;
@@ -109,7 +109,7 @@ Total coding time logged: [![wakatime](https://wakatime.com/badge/user/b52e42fd-
 [badge_placeholder_provider]: https://github.com/ZaifSenpai/placeholder-provider
 [img_github_readme_stats]: https://github.com/anuraghazra/github-readme-stats
 [linkedin]: https://linkedin.com/in/zaif
-[gmail]: mailto:escbutt@gmail.com
+[gmail]: mailto:zaif.dev@gmail.com
 [wakatime]: https://wakatime.com/@ZaifSenpai
 [upwork]: https://www.upwork.com/freelancers/~01c4bacce3395c8eb8
 [fiverr]: https://www.fiverr.com/kuwaydev

@@ -51,11 +51,12 @@
 
 ### Few of my projects
 
+[![ask-this-page-ai](https://img.shields.io/badge/Chromium-AskThisPageAi-8A2BE2?logo=googlechrome&logoColor=ffffff)][badge_ask_this_page_ai]
 [![wplace-tracer](https://img.shields.io/badge/Chromium-wplace--tracer-8A2BE2?logo=googlechrome&logoColor=ffffff)][badge_wplace_tracer]
 [![wakatrack-leaderboard](https://img.shields.io/badge/Chromium-wakatrack--leaderboard-8A2BE2?logo=googlechrome&logoColor=ffffff)][badge_wakatrack]
 [![react-chrome-extension-boilerplate](https://img.shields.io/badge/Chromium-react--chrome--extension--boilerplate-8A2BE2?logo=googlechrome&logoColor=ffffff)][badge_react_ext_boilerplate]
 
-[![chrome-ext-react](https://img.shields.io/badge/npm-chrome--ext--react-7A1BD2?logo=npm)][badge_react_ext_boilerplate_npm]
+[![chrome-ext-react](https://img.shields.io/badge/npm-chrome--ext--react-1ea04c?logo=npm)][badge_react_ext_boilerplate_npm]
 
 [![pub package](https://img.shields.io/pub/v/dice_bear?label=dice_bear%20%7C%20pub&logo=flutter&color=02569B)][badge_dice_bear]
 [![pub package](https://img.shields.io/pub/v/randomizer_null_safe?label=randomizer_null_safe%20%7C%20pub&logo=flutter&color=02569B)][badge_randomizer_null_safe]
@@ -100,6 +101,7 @@ Total coding time logged: [![wakatime](https://wakatime.com/badge/user/b52e42fd-
 
 [badge_kofi]: https://ko-fi.com/zaifsenpai
 [badge_wakatime]: https://wakatime.com/@ZaifSenpai
+[badge_ask_this_page_ai]: https://github.com/ZaifSenpai/AskThisPageAi
 [badge_wplace_tracer]: https://github.com/ZaifSenpai/wplace-tracer
 [badge_wakatrack]: https://github.com/ZaifSenpai/wakatrack-leaderboard
 [badge_react_ext_boilerplate]: https://github.com/ZaifSenpai/react-chrome-extension-boilerplate

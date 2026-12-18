@@ -40,8 +40,9 @@
 - 🎬 Movies, TV series, and anime ✌🏻😌
 - 🌳 Exploring nature, mountains, and the outdoors 🏔️🚶🏻‍♂️
 
-[Meet me][meeting]
+[Schedule a meeting with me][meeting]
 
+[![Hire Me On Upwork](https://img.shields.io/badge/Upwork-Hire_Me_on_Upwork-%236FDA44.svg?style=flat&logo=upwork&logoColor=6FDA44&labelColor=black)][upwork]&nbsp;&nbsp;
 
 <img
   src="https://placehold.co/1x1/FF00FF/FF00FF.png"
@@ -92,10 +93,6 @@ Total coding time logged: [![wakatime](https://wakatime.com/badge/user/b52e42fd-
 [<img alt="Huzaifa Butt | LinkedIn" height="22px" src="https://i.imgur.com/OQUXwNp.jpeg"/>][linkedin]
 &nbsp;&nbsp;
 [<img alt="Send email to zaif.dev@gmail.com" height="22px" src="https://i.imgur.com/20rBedd.jpeg"/>][gmail]
-<br />
-<br />
-[![Hire Me On Upwork](https://img.shields.io/badge/Upwork-Hire_Me-%236FDA44.svg?style=flat&logo=upwork&logoColor=6FDA44&labelColor=black)][upwork]&nbsp;&nbsp;
-[![Hire Me On Fiverr](https://img.shields.io/badge/Fiverr-Hire_Me-%231DBF73.svg?style=flat&logo=fiverr&logoColor=white)][fiverr]
 
 [//]: # ( Links )
 
@@ -114,5 +111,4 @@ Total coding time logged: [![wakatime](https://wakatime.com/badge/user/b52e42fd-
 [gmail]: mailto:zaif.dev@gmail.com
 [wakatime]: https://wakatime.com/@ZaifSenpai
 [upwork]: https://www.upwork.com/freelancers/~01c4bacce3395c8eb8
-[fiverr]: https://www.fiverr.com/kuwaydev
 [meeting]: https://calendar.app.google/8dVvDEAYArJNqjrU7

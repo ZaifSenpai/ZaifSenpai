@@ -40,9 +40,9 @@
 - 🎬 Movies, TV series, and anime ✌🏻😌
 - 🌳 Exploring nature, mountains, and the outdoors 🏔️🚶🏻‍♂️
 
-[Schedule a meeting with me][meeting]
-
-[![Hire Me On Upwork](https://img.shields.io/badge/Upwork-Hire_Me_on_Upwork-%236FDA44.svg?style=flat&logo=upwork&logoColor=6FDA44&labelColor=black)][upwork]&nbsp;&nbsp;
+<!-- [Schedule a meeting with me][meeting] -->
+[![Schedule a meeting with me](https://img.shields.io/badge/Meet_me-%230756C9.svg?style=flat&logo=googlecalendar&logoColor=0756C9&labelColor=white)][meeting]&nbsp;&nbsp;
+[![Hire Me On Upwork](https://img.shields.io/badge/Upwork-Hire_Me_on_Upwork-%236FDA44.svg?style=flat&logo=upwork&logoColor=6FDA44&labelColor=black)][upwork]
 
 <img
   src="https://placehold.co/1x1/FF00FF/FF00FF.png"

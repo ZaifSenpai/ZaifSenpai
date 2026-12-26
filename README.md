@@ -1,114 +1,99 @@
-<span>
-  <img src="https://placehold.co/1x1/FF00FF/FF00FF.png" width="200px" height="10px" title="A mystery" />
-  <img src="https://placehold.co/1x1/FF00FF/FF00FF.png" width="200px" height="10px" title="What could this mean?" />
-  <img src="https://placehold.co/1x1/FF00FF/FF00FF.png" width="10px" height="10px" title="hmmm..." />
-  <img src="https://placehold.co/1x1/FF00FF/FF00FF.png" width="10px" height="10px" title="Maybe" />
-</span>
-<br/>
-<span>
-  <img src="https://placehold.co/1x1/FF00FF/FF00FF.png" width="10px" height="10px" title="This" />
-  <img src="https://placehold.co/1x1/FF00FF/FF00FF.png" width="200px" height="10px" title="is" />
-</span>
-<br/>
-<span>
-  <img src="https://placehold.co/1x1/FF00FF/FF00FF.png" width="10px" height="10px" title="some" />
-  <img src="https://placehold.co/1x1/FF00FF/FF00FF.png" width="10px" height="10px" title="kind" />
-</span>
-<br/>
-<span>
-  <img src="https://placehold.co/1x1/FF00FF/FF00FF.png" width="10px" height="10px" title="of" />
-  <img src="https://placehold.co/1x1/FF00FF/FF00FF.png" width="200px" height="10px" title="code" />
-  <img src="https://placehold.co/1x1/FF00FF/FF00FF.png" width="10px" height="10px" title="Beep" />
-  <img src="https://placehold.co/1x1/FF00FF/FF00FF.png" width="10px" height="10px" title="Boop" />
-</span>
+<div align="center">
 
-<br/>
+# Huzaifa Butt
 
-### Hi, I am Huzaifa Butt - aka ZaifSenpai 👋
-🔭 Building software, exploring new technologies, and working on projects that solve real problems.
+### Software Engineer · Builder · Product Thinker
 
-- 💻 Programmer since 2013
-- 👨🏻‍💻 Software Engineer by profession
-- 🚀 10+ years of software development experience
-- 🌍 Worked with 40+ clients worldwide
-- 🛠️ Built and contributed to 10+ SaaS products
+I turn complex ideas into reliable, scalable software.
 
-### Things I love spending time on
+[![Upwork](https://img.shields.io/badge/Hire_on-Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)][upwork]
+[![Fiverr](https://img.shields.io/badge/Hire_on-Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)][fiverr]
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)][linkedin]
+[![Email](https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)][gmail]
 
-- 🧑🏻‍💻 Problem-solving - that's why I code ❤️‍🔥
-- 👾 Gaming
-- 🎬 Movies, TV series, and anime ✌🏻😌
-- 🌳 Exploring nature, mountains, and the outdoors 🏔️🚶🏻‍♂️
+</div>
 
-<!-- [Schedule a meeting with me][meeting] -->
-[![Schedule a meeting with me](https://img.shields.io/badge/Meet_me-%230756C9.svg?style=flat&logo=googlecalendar&logoColor=0756C9&labelColor=white)][meeting]&nbsp;&nbsp;
-[![Hire Me On Upwork](https://img.shields.io/badge/Upwork-Hire_Me_on_Upwork-%236FDA44.svg?style=flat&logo=upwork&logoColor=6FDA44&labelColor=black)][upwork]
+## About Me
 
-<img
-  src="https://placehold.co/1x1/FF00FF/FF00FF.png"
-  width="100%"
-  height="2px"
-/>
+Software Engineer with **6+ years of professional experience**, trusted by **40+ clients worldwide** and passionate about building products that solve real problems.
 
-### Few of my projects
+- Built and scaled **10+ SaaS products** from the ground up
+- Strong focus on clean architecture, maintainable code, and great developer experience
+- Enjoys taking an idea from first principles to a production-ready product
 
-[![ask-this-page-ai](https://img.shields.io/badge/Chromium-AskThisPageAi-8A2BE2?logo=googlechrome&logoColor=ffffff)][badge_ask_this_page_ai]
-[![wplace-tracer](https://img.shields.io/badge/Chromium-wplace--tracer-8A2BE2?logo=googlechrome&logoColor=ffffff)][badge_wplace_tracer]
-[![wakatrack-leaderboard](https://img.shields.io/badge/Chromium-wakatrack--leaderboard-8A2BE2?logo=googlechrome&logoColor=ffffff)][badge_wakatrack]
-[![react-chrome-extension-boilerplate](https://img.shields.io/badge/Chromium-react--chrome--extension--boilerplate-8A2BE2?logo=googlechrome&logoColor=ffffff)][badge_react_ext_boilerplate]
+## Featured Work
 
-[![chrome-ext-react](https://img.shields.io/badge/npm-chrome--ext--react-1ea04c?logo=npm)][badge_react_ext_boilerplate_npm]
+| Area | Projects |
+| :--- | :--- |
+| **Browser Extensions** | [wplace-tracer][wplace-tracer] · [wakatrack-leaderboard][wakatrack] · [chrome-ext-react][chrome-ext-react] |
+| **Dart / Flutter** | [dice_bear][dice-bear] · [randomizer_null_safe][randomizer-null-safe] |
+| **Ruby on Rails** | [Placeholder Provider][placeholder-provider] |
 
-[![pub package](https://img.shields.io/pub/v/dice_bear?label=dice_bear%20%7C%20pub&logo=flutter&color=02569B)][badge_dice_bear]
-[![pub package](https://img.shields.io/pub/v/randomizer_null_safe?label=randomizer_null_safe%20%7C%20pub&logo=flutter&color=02569B)][badge_randomizer_null_safe]
+## Tech & Tools
 
-[![Placeholder Provider](https://img.shields.io/badge/Rails-Placeholder_Provider-%23CC342D.svg?style=flat&logo=ruby-on-rails&logoColor=white)][badge_placeholder_provider]
+<div align="center">
 
-<img
-  src="https://placehold.co/1x1/FF00FF/FF00FF.png"
-  width="100%"
-  height="2px"
-/>
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=fff)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=fff)
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=fff)
+![Rails](https://img.shields.io/badge/Rails-D30001?style=for-the-badge&logo=rubyonrails&logoColor=fff)
+![Chrome](https://img.shields.io/badge/Chrome_Extensions-4285F4?style=for-the-badge&logo=googlechrome&logoColor=fff)
 
-### Some statistics
+</div>
 
-Total coding time logged: [![wakatime](https://wakatime.com/badge/user/b52e42fd-90b4-43d2-ab06-a8c0cd031b36.svg)][badge_wakatime]
+## GitHub Activity
 
-![My GitHub stats](https://github-readme-stats.vercel.app/api?username=zaifsenpai&count_private=true&show_icons=true&theme=dark)
+<div align="center">
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=zaifsenpai&theme=dark&langs_count=10&hide_title=true&layout=compact)][img_github_readme_stats]
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ZaifSenpai&count_private=true&show_icons=true&theme=tokyonight&hide_border=true">
+  <img alt="Huzaifa's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ZaifSenpai&count_private=true&show_icons=true&theme=default&hide_border=true">
+</picture>
 
-#### Wakatime Top Languages
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ZaifSenpai&layout=compact&langs_count=8&theme=tokyonight&hide_border=true">
+  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZaifSenpai&layout=compact&langs_count=8&theme=default&hide_border=true">
+</picture>
 
-[<img src="https://wakatime.com/share/@ZaifSenpai/bb973ed8-0387-4178-931e-299ad5a19fb0.png" />][wakatime]
+</div>
 
-<img
-  src="https://placehold.co/1x1/FF00FF/FF00FF.png"
-  width="100%"
-  height="2px"
-/>
+## Coding Activity
 
-### Connect with me
+<div align="center">
 
-[<img alt="Huzaifa Butt | LinkedIn" height="22px" src="https://i.imgur.com/OQUXwNp.jpeg"/>][linkedin]
-&nbsp;&nbsp;
-[<img alt="Send email to zaif.dev@gmail.com" height="22px" src="https://i.imgur.com/20rBedd.jpeg"/>][gmail]
+[![WakaTime](https://wakatime.com/badge/user/b52e42fd-90b4-43d2-ab06-a8c0cd031b36.svg)][wakatime]
 
-[//]: # ( Links )
+<a href="https://wakatime.com/@ZaifSenpai">
+  <img src="https://wakatime.com/share/@ZaifSenpai/bb973ed8-0387-4178-931e-299ad5a19fb0.png" alt="WakaTime coding activity"/>
+</a>
 
-[badge_kofi]: https://ko-fi.com/zaifsenpai
-[badge_wakatime]: https://wakatime.com/@ZaifSenpai
-[badge_ask_this_page_ai]: https://github.com/ZaifSenpai/AskThisPageAi
-[badge_wplace_tracer]: https://github.com/ZaifSenpai/wplace-tracer
-[badge_wakatrack]: https://github.com/ZaifSenpai/wakatrack-leaderboard
-[badge_react_ext_boilerplate]: https://github.com/ZaifSenpai/react-chrome-extension-boilerplate
-[badge_react_ext_boilerplate_npm]: https://www.npmjs.com/package/chrome-ext-react
-[badge_dice_bear]: https://pub.dev/packages/dice_bear
-[badge_randomizer_null_safe]: https://pub.dev/packages/randomizer_null_safe
-[badge_placeholder_provider]: https://github.com/ZaifSenpai/placeholder-provider
-[img_github_readme_stats]: https://github.com/anuraghazra/github-readme-stats
+</div>
+
+## Beyond the Keyboard
+
+Problem-solving is the thread connecting everything I do. Away from code, you'll usually find me:
+
+- Gaming 🎮
+- Watching movies, TV series, and anime 🎬
+- Exploring nature through walks and hikes 🌿
+
+<div align="center">
+
+**Have an idea worth building? Let's make it happen.**
+
+</div>
+
+[upwork]: https://www.upwork.com/freelancers/zaif
+[fiverr]: https://www.fiverr.com/kuwaydev
 [linkedin]: https://linkedin.com/in/zaif
-[gmail]: mailto:zaif.dev@gmail.com
+[gmail]: mailto:escbutt@gmail.com
 [wakatime]: https://wakatime.com/@ZaifSenpai
-[upwork]: https://www.upwork.com/freelancers/~01c4bacce3395c8eb8
-[meeting]: https://calendar.app.google/8dVvDEAYArJNqjrU7
+[wplace-tracer]: https://github.com/ZaifSenpai/wplace-tracer
+[wakatrack]: https://github.com/ZaifSenpai/wakatrack-leaderboard
+[react-ext]: https://github.com/ZaifSenpai/react-chrome-extension-boilerplate
+[chrome-ext-react]: https://www.npmjs.com/package/chrome-ext-react
+[dice-bear]: https://pub.dev/packages/dice_bear
+[randomizer-null-safe]: https://pub.dev/packages/randomizer_null_safe
+[placeholder-provider]: https://github.com/ZaifSenpai/placeholder-provider

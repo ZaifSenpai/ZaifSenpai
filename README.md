@@ -7,7 +7,6 @@
 I turn complex ideas into reliable, scalable software.
 
 [![Upwork](https://img.shields.io/badge/Hire_on-Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)][upwork]
-[![Fiverr](https://img.shields.io/badge/Hire_on-Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)][fiverr]
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)][linkedin]
 [![Email](https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)][gmail]
 
@@ -86,7 +85,6 @@ Problem-solving is the thread connecting everything I do. Away from code, you'll
 </div>
 
 [upwork]: https://www.upwork.com/freelancers/zaif
-[fiverr]: https://www.fiverr.com/kuwaydev
 [linkedin]: https://linkedin.com/in/zaif
 [gmail]: mailto:escbutt@gmail.com
 [wakatime]: https://wakatime.com/@ZaifSenpai

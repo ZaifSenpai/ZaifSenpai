@@ -86,7 +86,7 @@ Problem-solving is the thread connecting everything I do. Away from code, you'll
 
 [upwork]: https://www.upwork.com/freelancers/zaif
 [linkedin]: https://linkedin.com/in/zaif
-[gmail]: mailto:escbutt@gmail.com
+[gmail]: mailto:zaif.dev@gmail.com
 [wakatime]: https://wakatime.com/@ZaifSenpai
 [wplace-tracer]: https://github.com/ZaifSenpai/wplace-tracer
 [wakatrack]: https://github.com/ZaifSenpai/wakatrack-leaderboard
